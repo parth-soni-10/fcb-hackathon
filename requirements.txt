@@ -3,7 +3,7 @@
 # headless-execution stack.
 numpy==2.5.5
 pandas==3.1.2
-matplotlib==3.11.0
+matplotlib==3.11.2
 
 # Only for `jupyter nbconvert --to notebook --execute` (Colab and Jupyter provide these already).
 nbformat==5.11.1
